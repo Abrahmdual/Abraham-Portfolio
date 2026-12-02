@@ -663,7 +663,7 @@ footer p {
 
 .education-card:hover {
     transform: translateY(-5px);
-    border-color: #60a5fa;
+    border-color: #5598ea;
 }
 
 .education-icon {
@@ -672,7 +672,7 @@ footer p {
 }
 
 .education-label {
-    color: #60a5fa;
+    color: #579ff7;
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 1.5px;
