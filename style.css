@@ -791,9 +791,9 @@ footer p {
 /* ===== DARK AND LIGHT MODE ===== */
 
 :root {
-    --bg: #0f172a;
+    --bg: #253f85;
     --text: #f8fafc;
-    --card: #172033;
+    --card: #edf1f8;
     --muted: #aab4c5;
     --accent: #60a5fa;
 }
