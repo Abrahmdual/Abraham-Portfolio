@@ -37,7 +37,7 @@ h2 {
 }
 
 p {
-    color: #b7c4d8;
+    color: #bfcada;
 }
 
 /* ===== NAVIGATION ===== */
@@ -52,7 +52,7 @@ p {
     gap: 24px;
     padding: 18px 8%;
     background: rgba(17, 23, 39, 0.94);
-    border-bottom: 1px solid #093274;
+    border-bottom: 1px solid #0c3b86;
     backdrop-filter: blur(12px);
 }
 
