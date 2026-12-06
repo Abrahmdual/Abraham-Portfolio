@@ -379,7 +379,7 @@ footer {
     padding: 25px 8%;
     border-top: 1px solid #1e293b;
     text-align: center;
-    background: #080d18;
+    background: #0d1528;
 }
 
 footer p {
@@ -793,7 +793,7 @@ footer p {
 :root {
     --bg: #253f85;
     --text: #f8fafc;
-    --card: #edf1f8;
+    --card: #172033;
     --muted: #aab4c5;
     --accent: #60a5fa;
 }
