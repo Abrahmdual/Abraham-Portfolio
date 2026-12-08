@@ -1,4 +1,3 @@
-
 /* ===== RESET AND GLOBAL STYLES ===== */
 
 * {
@@ -91,11 +90,9 @@ p {
     align-items: center;
     gap: 55px;
     background:
-        radial-gradient(
-            ellipse at 85% 35%,
+        radial-gradient(ellipse at 85% 35%,
             rgba(37, 99, 235, 0.17),
-            transparent 45%
-        ),
+            transparent 45%),
         #0b1120;
 }
 
@@ -208,22 +205,22 @@ p {
     background: #172033;
 }
 
-.window-top > span {
+.window-top>span {
     width: 10px;
     height: 10px;
     border-radius: 50%;
     background: #64748b;
 }
 
-.window-top > span:first-child {
+.window-top>span:first-child {
     background: #fb7185;
 }
 
-.window-top > span:nth-child(2) {
+.window-top>span:nth-child(2) {
     background: #fbbf24;
 }
 
-.window-top > span:nth-child(3) {
+.window-top>span:nth-child(3) {
     background: #34d399;
 }
 
@@ -331,7 +328,7 @@ p {
     margin-bottom: 12px;
 }
 
-.project-card > p:not(.project-number) {
+.project-card>p:not(.project-number) {
     margin-bottom: 20px;
 }
 
@@ -356,11 +353,9 @@ p {
 .contact-section {
     text-align: center;
     background:
-        radial-gradient(
-            ellipse at center,
+        radial-gradient(ellipse at center,
             rgba(36, 94, 220, 0.13),
-            transparent 65%
-        ),
+            transparent 65%),
         #101827;
 }
 
@@ -527,7 +522,9 @@ footer p {
 }
 
 @keyframes blink {
-    0%, 100% {
+
+    0%,
+    100% {
         opacity: 1;
     }
 
@@ -573,8 +570,8 @@ footer p {
     border-radius: 16px;
     padding: 28px;
     transition: transform 0.3s ease,
-                border-color 0.3s ease,
-                box-shadow 0.3s ease;
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
 }
 
 .portfolio-project-card:hover {
@@ -658,7 +655,7 @@ footer p {
     border: 1px solid rgba(127, 143, 165, 0.18);
     border-radius: 16px;
     transition: transform 0.3s ease,
-                border-color 0.3s ease;
+        border-color 0.3s ease;
 }
 
 .education-card:hover {
@@ -691,7 +688,7 @@ footer p {
     margin-bottom: 15px;
 }
 
-.education-details > p:not(.education-label) {
+.education-details>p:not(.education-label) {
     color: var(--muted, #aab4c5);
     line-height: 1.7;
     margin-bottom: 18px;
@@ -751,7 +748,7 @@ footer p {
     font-weight: bold;
     border-radius: 8px;
     transition: background 0.3s ease,
-                transform 0.3s ease;
+        transform 0.3s ease;
 }
 
 .contact-button:hover {
@@ -835,6 +832,6 @@ section,
 .education-card,
 .contact-card {
     transition: background-color 0.3s ease,
-                color 0.3s ease,
-                border-color 0.3s ease;
+        color 0.3s ease,
+        border-color 0.3s ease;
 }
