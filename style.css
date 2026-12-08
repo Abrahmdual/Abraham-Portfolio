@@ -318,7 +318,7 @@ p {
 }
 
 .project-number {
-    color: #60a5fa;
+    color: #5a9ae9;
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 2px;
@@ -358,7 +358,7 @@ p {
     background:
         radial-gradient(
             ellipse at center,
-            rgba(37, 99, 235, 0.13),
+            rgba(36, 94, 220, 0.13),
             transparent 65%
         ),
         #101827;
