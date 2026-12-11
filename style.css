@@ -50,7 +50,7 @@ p {
     justify-content: space-between;
     gap: 24px;
     padding: 18px 8%;
-    background: rgba(17, 23, 39, 0.94);
+    background: rgba(24, 33, 56, 0.94);
     border-bottom: 1px solid #0e3b83;
     backdrop-filter: blur(12px);
 }
